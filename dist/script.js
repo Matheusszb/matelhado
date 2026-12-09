@@ -63,6 +63,29 @@
     const input = comparison.querySelector('input[type="range"]');
     if (!input) return;
     const update = () => comparison.style.setProperty("--split", `${input.value}%`);
+    const updateFromPointer = (event) => {
+      const { left, width } = comparison.getBoundingClientRect();
+      input.value = String(Math.round(Math.min(100, Math.max(0, ((event.clientX - left) / width) * 100))));
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    };
+    let activePointer = null;
+    comparison.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "mouse" && event.button !== 0) return;
+      activePointer = event.pointerId;
+      comparison.setPointerCapture(event.pointerId);
+      input.focus({ preventScroll: true });
+      updateFromPointer(event);
+    });
+    comparison.addEventListener("pointermove", (event) => {
+      if (event.pointerId === activePointer) updateFromPointer(event);
+    });
+    const stopDragging = (event) => {
+      if (event.pointerId !== activePointer) return;
+      activePointer = null;
+      if (comparison.hasPointerCapture(event.pointerId)) comparison.releasePointerCapture(event.pointerId);
+    };
+    comparison.addEventListener("pointerup", stopDragging);
+    comparison.addEventListener("pointercancel", stopDragging);
     input.addEventListener("input", update);
     input.addEventListener("change", update);
     update();
