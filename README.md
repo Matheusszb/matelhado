@@ -10,6 +10,8 @@ Site estático multipágina para apresentação dos serviços e pedidos de orça
 
 O comparador da primeira tela usa imagens **ilustrativas** da mesma residência e traz o aviso “Demonstração ilustrativa”. A seção “Transformações reais” usa as fotografias fornecidas pela empresa. Essas duas fontes não devem ser confundidas ao atualizar o conteúdo.
 
+A seção de reconhecimento usa a fotografia original da premiação sem recortes do rosto, certificado ou troféu. O selo de louros é vetorial e decorativo.
+
 Os ícones das redes sociais vêm do projeto [Simple Icons](https://github.com/simple-icons/simple-icons), sob licença CC0. As marcas pertencem aos respectivos titulares.
 
 ## Desenvolvimento e manutenção
@@ -52,7 +54,7 @@ Os links de orçamento usam `https://wa.me/5551996607127`, com mensagens especí
 - Formulário validado nos estados inválido e válido, incluindo a URL e o texto formatado para o WhatsApp.
 - As 11 páginas publicáveis retornaram HTTP 200; títulos exclusivos, um H1 por página, descrições, imagens com `alt` e links internos verificados. Nenhum erro ou aviso no console durante a navegação testada.
 - Os quatro links sociais responderam HTTP 200; o link do Facebook redirecionou para o perfil informado.
-- Lighthouse final sobre `dist/` (Edge headless): mobile **97 performance / 100 acessibilidade / 100 boas práticas / 100 SEO**; desktop **100 / 100 / 100 / 100**. Mobile: FCP 1177 ms, LCP 1430 ms, TBT 182 ms, CLS 0. Desktop: FCP 419 ms, LCP 419 ms, TBT 31 ms, CLS 0. São medições de laboratório locais, não resultados de campo. A canonical absoluta e o sitemap ainda dependem do domínio; o teste local não valida esses URLs públicos.
+- Lighthouse da versão atual no servidor local (Edge headless): mobile **100 performance / 100 acessibilidade / 100 boas práticas / 100 SEO**; desktop **100 / 100 / 100 / 100**. Mobile: FCP 1087 ms, LCP 1462 ms, TBT 71 ms, CLS 0. Desktop: FCP 484 ms, LCP 484 ms, TBT 78 ms, CLS 0. São medições de laboratório locais, não resultados de campo. A canonical absoluta e o sitemap ainda dependem do domínio; o teste local não valida esses URLs públicos.
 
 ## Confirmar antes de publicar
 
