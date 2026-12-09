@@ -1,0 +1,28 @@
+/.playwright-mcp/
+/__pycache__/
+*.pyc
+Thumbs.db
+
+# Arquivos originais do cliente e rascunhos; versões otimizadas estão em assets/media.
+/logo.png
+/WhatsApp Image*.jpeg
+/assets/images/
+/assets/favicon.svg
+/assets/fonts/bodoni-moda-latin.woff2
+/assets/fonts/dm-sans-latin.woff2
+
+# O build gera estas cópias na raiz para a prévia local; dist/ é a versão de publicação.
+/index.html
+/404.html
+/robots.txt
+/sitemap.xml
+/antes-e-depois/
+/contato/
+/limpeza-de-calcadas/
+/limpeza-de-fachadas/
+/limpeza-de-muros-e-paredes/
+/limpeza-de-telhado-a-seco/
+/limpeza-de-telhado-com-jato/
+/pintura-mecanizada/
+/politica-de-privacidade/
+/sobre/
