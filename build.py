@@ -287,7 +287,7 @@ def build() -> None:
         target = output / route.lstrip("/") / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, target)
-    for name in ("404.html", "robots.txt", "styles.css", "script.js", "_headers"):
+    for name in ("404.html", "robots.txt", "styles.css", "script.js", "_headers", "googleb170bdad2fa9668d.html"):
         shutil.copy2(ROOT / name, output / name)
     if SITE_URL:
         shutil.copy2(ROOT / "sitemap.xml", output / "sitemap.xml")
