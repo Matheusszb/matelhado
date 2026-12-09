@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 
 ROOT = Path(__file__).parent
-SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://matelhadomagico.vercel.app").rstrip("/")
 PHONE = "5551996607127"
 PHONE_DISPLAY = "(51) 99660-7127"
 ADDRESS = "Rua Pampeiro, 476, bairro Campina, São Leopoldo – RS"

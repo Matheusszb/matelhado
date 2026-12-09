@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://matelhadomagico.vercel.app/sitemap.xml
