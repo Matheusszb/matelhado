@@ -41,6 +41,8 @@ Substitua o exemplo pelo domínio verdadeiro. O build então gera URLs canônica
 
 Para Cloudflare Pages, configure o comando de build `python build.py` e o diretório de saída `dist`, conforme a [configuração de build da Cloudflare](https://developers.cloudflare.com/pages/get-started/git-integration/). O [ambiente de build do Pages](https://developers.cloudflare.com/pages/configuration/build-image/) oferece Python; confirme uma versão 3.10 ou superior. Defina `SITE_URL` como variável de ambiente com o domínio público. O arquivo [`_headers`](https://developers.cloudflare.com/pages/configuration/headers/) adiciona cabeçalhos de segurança às respostas estáticas do Pages. A arquitetura não exige servidor, banco de dados nem framework JavaScript. Faça uma prévia na hospedagem, confira links, metadados, formulário e `sitemap.xml`, e só então altere o domínio ou DNS mediante autorização.
 
+Na Vercel, `vercel.json` seleciona a pasta `dist/` já versionada como saída estática e aplica os mesmos cabeçalhos de segurança de `_headers`. O projeto conectado ao GitHub está acessível em [matelhadomagico.vercel.app](https://matelhadomagico.vercel.app/). Esse endereço da Vercel é uma prévia pública; o domínio definitivo ainda será informado para `SITE_URL`, canonical e sitemap. Nenhuma configuração de DNS foi alterada.
+
 Verifique a consistência de nome, endereço e telefone com o Perfil da Empresa no Google antes da publicação. Após publicar, envie o sitemap aos mecanismos de busca via Search Console e Bing Webmaster Tools. `llms.txt` não foi incluído: não é necessário para indexação e não substituiria páginas rastreáveis e informações verificáveis.
 
 ## Conversões e privacidade
@@ -63,4 +65,4 @@ Os links de orçamento usam `https://wa.me/5551996607127`, com mensagens especí
 3. Fotografias próprias de limpeza de calçadas, fachadas, muros e pintura mecanizada, se a empresa desejar ilustrar cada página com serviços reais. Atualmente essas páginas não apresentam fotos falsas.
 4. A empresa confirmou atendimento em São Leopoldo e região. Antes de citar municípios específicos, confirme cada um com a equipe.
 
-O projeto **não foi publicado** e nenhuma configuração de DNS foi alterada.
+O site está publicado na prévia da Vercel; o domínio definitivo ainda não foi configurado.
